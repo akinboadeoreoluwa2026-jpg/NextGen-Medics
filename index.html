@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <title>NGM Clinic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  />
+    <link rel="icon" href=".images/ngmc.jpg" type="image/png" />
+    <link rel="stylesheet" href="./styles.css"  />
+    <!-- Animate On Scroll -->
+     <link rel="stylesheet" href= "https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Font Awesome Icons -->
+     <link
+   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    rel="stylesheet"
+    />
+    <!--SweetAlert2 CSS and JS-->
+    <link
+    href="https:cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"
+    rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+</head>
+<body>
+
+  <!-- Scroll to Top button -->
+   <button class="arrow-up" id="scrollTopBtn" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+   </button>
+    <!-- header section -->
+    <header class="flexing mobile-header">
+        <a href="#">
+          <h1>NGMC</h1>
+          </a>
+
+        <!-- Mobile menu-icon -->
+        <div class="menu-icon" id="openBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+        <!-- Overlay menu -->
+         <div class="menu-content" id="menu">
+            <div class="close-icon" id="closeBtn">
+                <i class="fas fa-times"></i>
+            </div>
+            <nav>
+                <ul class="flexing mobile-menu">
+               <li><a href="#">Home</a></li>
+               <li><a href="#about">About Us</a></li>
+               <li><a href="#services">Sevices</a></li>
+               <li><a href="#gallery">Gallery</a></li>
+               <li><a href="#testimonials">Testimonials</a></li>
+               <li>
+                <a id="booking" href="#book_appointment">Book Appointment</a>
+              </li>
+                </ul>
+            </nav>
+         </div>
+    </header>
+
+    <!-- Hero & Banner section -->
+     <main class="flexing">
+        <section class="intro" data-aos="fade-right">
+            <h2>
+                Welcome To 
+                <p id="nextgenmed">NextGen Medics</p>
+                Clinic
+            </h2>
+            <p>Providing Support to ensure healthy pregnancy</p>
+            <a href="#book_appointment"><button>Book Appointment</button></a>
+        </section>
+
+        <img src="./images/Banner.jpg" alt="Banner Image" data-aos="fade-down">
+        </main>
+
+ <!-- About Us section -->
+     <section id="about_us">
+        <article class="flexing bg about_us padding dim-dark-color">
+            <aside id="about_us_content">
+                <h2>About Us</h2>
+                <p>
+                At NextGen Medics Clinic, we are dedicated to supporting women and families through every stage of pregnancy and beyond. Our mission is to ensure healthier pregnancies, safer deliveries, and confident parenting through compassionate care and expert guidance. <br /> <br/ > Beyond clinical services, we believe in empowering families with knowledge, offering educational resources, counselling, and community programs designed to make the journey to parenthood less overwhelming and more joyful. <br /> <br /> Your health and your baby’s future are at the heart of everything we do. Together, we’re building healthier generations, one pregnancy at a time.
+                </p>
+            </aside>
+
+            <img src="./images/about us.jpg" alt="About Us Image">
+        </article>
+     </section>
+
+     <!-- services Section -->
+      <section id="services">
+        <div class="bg dim-dark-color padding services">
+            <h2>Our Services</h2>
+            <p>
+                At NextGen Medics Clinic,we provide comprehensive care and convenient support to make your pregnancy journey smoothandreassuring. 
+            </p>
+            <div class="container">
+                <!-- First srticle -->
+                <article data-aos="fade-up">
+                    <h3>Qualified Doctors</h3>
+                    <p>Our experienced medical team offers expert guidance and compassionate care tailored to your needs.</p>
+                </article>
+                <!-- Second article -->
+                <article data-aos="fade-up">
+                    <h3>Private Support</h3>
+                    <p>We ensue a confidntial and comfortable environment where you feel safe to discusss every concern.</p>
+                </article>
+                <!-- Third article -->
+                <article data-aos="fade-up">
+                    <h3>24/7 Services</h3>
+                    <p>Around-the-clock assistance for urgent questons or care, because your health doesn't keep office hours.</p>
+                </article>
+                <!-- Forth article -->
+                <article data-aos="fade-up">
+                    <h3>Online Booking</h3>
+                    <p>Schedule visits easily through our user-friendly online platform.
+      Boooking an appointment is just a few clicks away.</p>
+                </article>
+
+            </div>
+        </div>
+      </section>
+
+      <!-- Gallery section -->
+       <section id="gallery">
+        <div class="gallery padding bg dim-dark-color">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <img src="./images/gallery/1.jpg.jpg"alt="Gallery image 1" id="gallery-image-1" data-aos="zoom-in">
+                <img src="./images/gallery/2.jpg.jpg" alt="Gallery image 2" id="gallery-image-2" data-aos="zoom-in">
+                <img src="./images/gallery/3.jpg.jpg" alt="Gallery image 3" id="gallery-image-3" data-aos="zoom-in">
+                <img src="./images/gallery/4.jpg.jpg" alt="Gallery image 4" id="gallery-image-4" data-aos="zoom-in">
+                <img src="./images/gallery/5.jpg.jpg" alt="Gallery image 5" id="gallery-image-5" data-aos="zoom-in">
+            </div>
+        </div>
+       </section>
+
+
+       <!--testimonials section-->
+<section id="testimonials">
+  <div class="bg dim-dark-color padding testimonials">
+    <h2>What Our Patients say</h2>
+    <div class="carousel-track" data-aos="fade-up">
+      <!--first testimonial-->
+      <div class="testimonial fade">
+        <blockquote>
+          "NextGen Medics Clinic made my first pregnancy journey stress-free. The doctors explained every step and always reassured me. I felt truly cared for".
+          <footer>
+            -Chiamaka Okafor.
+          </footer>
+        </blockquote>
+      </div>
+      <!--second testimonial-->
+      <div class="testimonial fade">
+        <blockquote>
+        "My wife and I are grateful for the private support we received. The team was professional yet waem, and their 24/7 availability gave us peace of mind".
+          <footer>
+            -Ibrahim Yusuf.
+          </footer>
+        </blockquote>
+      </div>
+      <!--third testimonial-->
+      <div class="testimonial fade">
+        <blockquote>
+          "As a first-time mom, I had many questions.The online booking and flexible appointments made it easy for me to keep up with my check-ups without stress".
+          <footer>
+            -Funke Adeyemi.
+          </footer>
+        </blockquote>
+      </div>
+      <!--forth testimonial-->
+      <div class="testimonial fade">
+        <blockquote>
+          "The clinic combines modern facilities with genuine compassion. From the reception to the doctos,eveyone treated us like family".
+                 <footer>
+            -Emeka Nwosu.
+          </footer>
+        </blockquote>
+      </div>
+      <!--fifth testimonial-->
+      <div class="testimonial fade">
+        <blockquote>
+          "I recommend NextGen Medics to every expectant mother. Their guidance and follow-up even after delievery show how much they care about healthy families".
+          <footer>
+            -Aisha Ndama.
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Book appointment section -->
+ <section id="book_appointment">
+  <div class="book_appointment padding dim-dark-color bg">
+    <h2>Book appointment</h2>
+    <div class="flexing book-container">
+      <div class="form-container">
+        <form id="form">
+          <label for="Fname">First Name</label>
+          <input type="text"
+           name="firstname"
+            id="fname" 
+            placeholder="Your first name..." />
+      
+          <label for="lname">Last name</label>
+          <input type="text"
+           name="lastname" 
+           id="lname" 
+           placeholder="Your last name..." />
+        
+          <label for="email">Email</label>
+          <input type="text" 
+          name="email"
+           id="fname" 
+           placeholder="Your email..." />
+        
+          <label for="phone">Phone Number</label>
+          <input type="text" 
+          name="number" 
+          id="phone;;"
+           placeholder="Your Phone mumber..." />
+        
+          <label for="date">Choose date</label>
+          <input 
+          type="date"
+           name="date" 
+           id="date" 
+           placeholder="Choose a date..." />
+        
+          <label for="time">Choose time</label>
+          <input type="time" 
+          name="time" 
+          id="time" 
+          placeholder="Your preferred time..." />
+          <label for="reason">Reason for Appointment</label>
+          <textarea name="reason"
+           id="reason"
+           placeholder="Let us know why you're booking this appointment..."
+           style="height: 200px;"
+           ></textarea>
+           <input type="submit" value="Book Appointment Now &rarr;">
+        </form>
+      </div>
+      <img src="./images/Booking.jpg.jpg" alt="Calendar Image" 
+      data-aos="zoom-in">
+    </div>
+  </div>
+ </section>
+
+<!-- Footer section -->
+ <footer class="footer">
+  <div class="footer--content footer--column">
+    <div data-aos="fade-up" class="first">
+      <a href="#">
+        <h1>NGMC</h1>
+      </a>
+    </div>
+    <div class="second">
+       <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="about us">About us</a></li>
+        <li><a href="services">Services</a></li>
+      </ul>
+    </div>
+  <div class="third">
+      <ul>
+        <li><a href="gallery">Gallery</a></li>
+        <li><a href="testimonials">Testimonials</a></li>
+        <li><a href="book appointment">Book Appointment</a>
+          </li>
+      </ul>
+    </div>
+    <div class="fourth">
+      <div class="Icons" data-aos="fade-up">
+        <a href="https://www.linkedin.com/company/nextgenmedics/"
+        target="_blank"
+        ><i class="fa-brands fa-linkedin icon"></i></a>
+        <a href="https://x.com/company/nextgenmedics/"
+        target="_blank"
+        ><i class="fa-brands fa-x-twitter icon"></i></a>
+        <a href="https://www.instagram.com/company/nextgenmedics/"
+        target="_blank"
+        ><i class="fa-brands fa-instagram icon"></i></a>
+      </div>
+      <p>&copy;Copyright 2025 NGMC. All rights reserved.</p>
+    </div>
+  </div>
+ </footer>
+  
+<!--JS Script file-->
+ <script src="script.js"></script>
+
+ <!--Animate on scroll-->
+ <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+ <script>
+  AOS.init();
+ </script>
+</body>
+</html>
